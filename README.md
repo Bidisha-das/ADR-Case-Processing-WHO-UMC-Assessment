@@ -51,3 +51,16 @@ This project uses a simulated dataset containing entirely fictional ADR case rec
 
 ## Learning Outcome
 This project provided practical exposure to pharmacovigilance concepts, ADR case documentation, seriousness review, causality classification, and interactive data visualization.
+## Project Screenshots
+
+### Main Power BI Dashboard
+![Main Dashboard](01_Main_Dashboard.png)
+
+### Visual Analysis
+![ADR Visual Analysis](02_WHO_UMC_Analysis.png)
+
+### Dataset Preview – Part 1
+![Dataset Preview 1](03_Dataset_Preview_Part1.png)
+
+### Dataset Preview – Part 2
+![Dataset Preview 2](04_Dataset_Preview_paer2.png)
